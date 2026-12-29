@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — Delon Dede Afdilah</title>
+  <meta name="description" content="Hubungi Delon Dede Afdilah melalui WhatsApp, Email, GitHub, atau Instagram." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigasi -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">DA</span>
+        <span class="brand-name">Delon Dede Afdilah</span>
+      </a>
+
+      <nav class="nav" id="navMenu" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="proyek.html">Proyek</a>
+        <a href="perjalanan.html">Perjalanan</a>
+        <a href="keahlian.html">Keahlian</a>
+        <a href="sertifikat.html">Sertifikat</a>
+        <a href="kontak.html" class="active" aria-current="page">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ubah tema terang atau gelap" title="Ubah Tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section page-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">06 / Kontak</p>
+          <h1>Mari Terhubung</h1>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-intro">
+              Terbuka untuk diskusi proyek web atau IoT, kolaborasi kegiatan teknologi, kebutuhan administrasi digital, maupun peluang kerja sama lainnya.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:delondede94@gmail.com">delondede94@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">WhatsApp</span>
+                <a href="https://wa.me/6282161606812" target="_blank" rel="noopener noreferrer">0821-6160-6812</a>
+              </li>
+              <li>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/DEDEVV99" target="_blank" rel="noopener noreferrer">github.com/DEDEVV99</a>
+              </li>
+              <li>
+                <span class="contact-label">Instagram</span>
+                <a href="https://www.instagram.com/delon.dda" target="_blank" rel="noopener noreferrer">@delon.dda</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <label for="senderName">Nama</label>
+              <input type="text" id="senderName" name="name" placeholder="Nama lengkap Anda" required />
+            </div>
+
+            <div class="form-row">
+              <label for="senderSubject">Topik</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Contoh: Diskusi proyek web / tawaran kerja sama" required />
+            </div>
+
+            <div class="form-row">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tulis pesan singkat Anda..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="sendWaBtn">Kirim via WhatsApp</button>
+              <button type="button" class="btn btn-secondary" id="sendEmailBtn">Kirim via Email</button>
+            </div>
+            <p class="form-note">Pesan akan otomatis dibuka di aplikasi WhatsApp atau Email Anda tanpa memerlukan backend.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Delon Dede Afdilah.</p>
+      <a href="#top" class="back-top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
